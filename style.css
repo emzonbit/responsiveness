@@ -1,0 +1,173 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* DESKTOP STYLES */
+ header .headercontainer{  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0px auto;
+}
+header .logoandnavlinkscontainer{
+    display: flex;
+    align-items: center;
+}
+header .navlinkscontainer{
+    margin-left: 30px;  
+}
+header .logocontainer a{
+    font-size: 15px;
+    font-weight: 800;
+    color: black;
+    text-decoration: none;
+
+}
+ header .navlinkscontainer a{
+    font-size: 13px;
+    color: rgb(94, 92, 92);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+ }
+ header .navlinkscontainer a:hover{
+color: black;
+ }
+ header .buttoncontainer a{
+    color: rgb(94, 92, 92);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 6px 10px;
+    font-weight: 500;
+
+ }
+ header .buttoncontainer .btn2{
+    border: 1px solid blue;
+    border-radius: 20px;
+ }
+ header .buttoncontainer a .btn2:hover{
+    color: black;
+ }
+ /* HIDE HAMBURGER ON DESKTOP */
+ .hamburger{
+  display: none;
+  width: 30px;
+  cursor: pointer;
+ }
+ /* HERO SECTION */
+ .herosection .herocontainer{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 50px   auto 0px auto;
+    padding-top: 40px;
+ }
+ .herosection .herocontent{
+   padding-right: 100px;
+ }
+ .herosection .herotitle h1{
+   font-size: 50px;
+ }
+ .herosection #head1{
+   margin-bottom: 0px;
+ }
+ .herosection #head2{
+   margin-top: 0px;
+ }
+ .herosection .herointro p{
+   font-size: 18px;
+   padding-right: 190px;
+   line-height: 23px;
+ }
+ /* .herosection .herointro button{ */
+   /* margin-top: 70px; */
+ 
+ .herosection .herointro button{
+  margin-top: 70px;
+   background-color: black;
+   color: white;
+   font-size: 15px;
+   padding: 10px 22px;
+   border: none;
+   border-radius: 10px;
+   font-weight: 800;
+ }
+ .herosection .herologos{
+    margin-top: 80px;
+ }
+ .herosection .herologos img{
+   width: 100px;
+   margin-left: 13px;
+   cursor: pointer;
+ }
+ .herosection .herologos img:hover{
+   color: black;
+ }
+ .herosection .heroimage img{
+    width: 400px;
+ }
+
+
+ /* RESPONSIVENESS */
+ @media(min-width:993px) {
+   header .hamburgercontainer{
+      display: none;
+      /* visibility: hidden; */
+   } 
+   .herosection .mobileimage{
+    display: none;
+   }
+ }
+
+ @media(max-width:992px){
+    header .navlinkscontainer{
+        display: none;
+    }
+    header .buttoncontainer{
+        display: none;
+    }
+    .herosection .heroimage{
+      display: none;
+    }
+    .herosection .herocontainer{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between;
+    width: 80%;
+    margin: 50px   auto 0px auto;
+    padding-top: 40px; */
+ }
+ .herosection .herotitle{
+  display: flex;
+  justify-content: center;
+ }
+ .herosection h1{
+   margin: 0px;
+ }
+ .herosection #head2{
+   margin-left: 10px;
+}
+.herosection .herocontent{
+   padding-right: 0px;
+   margin-top: 50px;
+}
+.herosection .herointro p{
+   padding-right: 0px;
+   text-align: center;
+ }
+ .herosection .herointro button{
+  display: block;
+  margin: 0px auto;
+ }
+ .herosection .herologos {
+  display: flex;
+  justify-content: center;
+ }
+
+
+
+}
